@@ -1,0 +1,18 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb
+    driverClassName: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+edamam:
+  app-id: YOUR_EDAMAM_APP_ID
+  app-key: YOUR_EDAMAM_APP_KEY
+  nutrition-url: https://api.edamam.com/api/nutrition-data
